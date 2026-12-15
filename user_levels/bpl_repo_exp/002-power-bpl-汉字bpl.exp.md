@@ -27,8 +27,25 @@ updated: "2026-12-10T22:35:27.043Z"
 ### 汉字 BPL
 ```bpl
 •prefs ["hanzi_aliases":1 "notation":"simplified" "prec":16]
+出是 "002·power·bpl·汉字bpl"
 出是 "吃透 power.bpl：符号 BPL 与汉字 BPL 对照"
 出是 "学习目标"
+注 几何平均：一串数先连乘，再开几次方
+GM 是 乘总幂除承(数ₐ)
+GM 2 8
+注 AGM：算术、几何两种平均轮流磨，磨到贴成同一个数
+GM 是 乘总幂除承(数ₐ)
+AGM 是 {取(((加总 除 数) 连 GM) 次永 乙)}
+AGM 1 2
+注 traj 记脚印：绕回历史就停，否则包起当前值递归走
+traj 是 {甲←空 ◇ 包乙 属 甲若甲; 甲连包乙 递 丙 乙}
+{2余乙若1加3乘乙; 乙除2} traj 7
+注 while：条件成立就一直递归做那个动作
+while 是 {丁 乙若递 丙 乙; 乙}
+{1去乙} while {" "属乙} "hello world"
+注 来源：user_levels/bpl_repo_exp
+注 前一个：001函数树形结构-发展历程.exp.md
+注 后一个：003-dfn-花括号函数全讲透.exp.md
 
 注 ===== 一、GM：几何平均 =====
 注 一串数相乘，再开几次方
