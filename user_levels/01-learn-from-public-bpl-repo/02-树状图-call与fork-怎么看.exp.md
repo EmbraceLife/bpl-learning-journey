@@ -43,8 +43,8 @@ updated: "2026-12-17T01:10:09.000Z"
 注 花括号定义不拆，试算拿样值喂一次画体里
 GMd 是 { (加总 乙) 幂 (除总 乙) }
 
-注 来源：user_levels/bpl_experiments
-注 前一个：017-几何平均-从零件到一行.exp.md
+注 来源：user_levels/01-learn-from-public-bpl-repo
+注 前一个：01-几何平均-从零件到一行.exp.md
 注 后一个：暂无（这是目前最后一篇）
 注 同级：003-fork-叉-讲透.exp.md
 注 父级：003-fork-叉-讲透.exp.md
