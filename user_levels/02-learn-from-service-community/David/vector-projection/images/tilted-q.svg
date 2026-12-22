@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400" viewBox="0 0 700 400" role="img" aria-labelledby="proj-title proj-desc" font-family="system-ui, sans-serif" fill="#192f47">
+    <title id="proj-title">Projecting (3, 4) onto the line through (0.8, 0.6)</title>
+    <desc id="proj-desc">The blue arrow forms an angle of 16.26 degrees with the green unit vector. The orange segment ends at the foot of the perpendicular, 4.8 units from the origin.</desc>
+    <rect width="700" height="400" fill="#ffffff"/>
+    <g fill="#54677e" font-size="12"><path d="M110 35V355 M46 291H366" stroke="#e3eaf2"/><text x="110" y="375" text-anchor="middle">1</text><text x="33" y="295" text-anchor="end">1</text><path d="M174 35V355 M46 227H366" stroke="#e3eaf2"/><text x="174" y="375" text-anchor="middle">2</text><text x="33" y="231" text-anchor="end">2</text><path d="M238 35V355 M46 163H366" stroke="#e3eaf2"/><text x="238" y="375" text-anchor="middle">3</text><text x="33" y="167" text-anchor="end">3</text><path d="M302 35V355 M46 99H366" stroke="#e3eaf2"/><text x="302" y="375" text-anchor="middle">4</text><text x="33" y="103" text-anchor="end">4</text><path d="M366 35V355 M46 35H366" stroke="#e3eaf2"/><text x="366" y="375" text-anchor="middle">5</text><text x="33" y="39" text-anchor="end">5</text><text x="43" y="375">0</text></g>
+    <path d="M46 24V355H380" fill="none" stroke="#9aadc2" stroke-width="1.5"/>
+    <g font-size="15" font-style="italic"><text x="385" y="360">x</text><text x="42" y="19">y</text></g>
+    <path d="M22 373L382 103" stroke="#94a3b8" stroke-width="2.2"/>
+    <path d="M46 355L291.76 170.68" stroke="#f4ac39" stroke-width="8" stroke-linecap="round"/>
+    <path d="M238 99L291.76 170.68" stroke="#536780" stroke-dasharray="5 4" stroke-width="2"/>
+    <path d="M282.16 177.88l-7.2 -9.6 9.6 -7.2" fill="none" stroke="#536780" stroke-width="1.8"/>
+    <path d="M46 355L232 107" stroke="#2563eb" stroke-width="3.5"/>
+    <path d="M238 99l-4.6 16.55 -10.4 -7.8z" fill="#2563eb"/>
+    <path d="M46 355L90 322" stroke="#15803d" stroke-width="4"/>
+    <path d="M97.2 316.6l-8.9 14.8 -7.8 -10.4z" fill="#15803d"/>
+    <path d="M115.6 262.2A116 116 0 0 1 138.8 285.4" stroke="#57687d" stroke-width="1.6" fill="none"/>
+    <circle cx="46" cy="355" r="3.8" fill="#192f47"/>
+    <circle cx="291.76" cy="170.68" r="5.8" fill="#b75d00" stroke="white" stroke-width="1.5"/>
+    <g font-size="16" font-weight="600">
+        <text x="232" y="85" text-anchor="end" fill="#1d4ed8">p = (3, 4)</text>
+        <text x="302" y="190" fill="#a14a00">q</text>
+        <text x="102" y="335" fill="#137237">u</text>
+        <text x="145" y="261" text-anchor="middle">α</text>
+        <text x="195" y="268" fill="#a14a00" transform="rotate(-36.87 195 268)">s = 4.8</text>
+    </g>
+    <path d="M402 30V370" stroke="#dce5ee"/>
+    <g font-size="15">
+        <text x="426" y="53" font-weight="650" fill="#1d4ed8">Original vector</text>
+        <text x="426" y="78">p = (3, 4)</text>
+        <text x="426" y="115" font-weight="650" fill="#137237">Unit direction</text>
+        <text x="426" y="140">u = (0.8, 0.6)</text>
+        <text x="426" y="165">Angle α = 16.26°</text>
+        <text x="426" y="205" font-weight="650" fill="#a14a00">Position along the line</text>
+        <text x="426" y="232">s = 3 × 0.8 + 4 × 0.6</text>
+        <text x="440" y="256">= 4.8</text>
+        <text x="426" y="299" font-weight="650" fill="#a14a00">Projected vector</text>
+        <text x="426" y="325">q = 4.8 × (0.8, 0.6)</text>
+        <text x="440" y="350">= (3.84, 2.88)</text>
+    </g>
+    </svg>

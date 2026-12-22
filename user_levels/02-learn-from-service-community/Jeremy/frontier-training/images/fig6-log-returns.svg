@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450" font-family="PingFang SC,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="460" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">算力翻倍，本事不一定翻倍</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12" fill="#64748b">Returns are logarithmic: every extra doubling buys less than the last</text>
+
+  <!-- axes -->
+  <line x1="80" y1="336" x2="852" y2="336" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="80" y1="88" x2="80" y2="336" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="470" y="358" text-anchor="middle" font-size="11" fill="#64748b">砸进去的算力（越往右越多）→</text>
+  <text x="34" y="212" text-anchor="middle" font-size="11" fill="#64748b" transform="rotate(-90 34 212)">本事</text>
+
+  <!-- dashed expectation -->
+  <line x1="110" y1="320" x2="820" y2="120" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,5"/>
+
+  <!-- actual log curve -->
+  <path d="M110 320 C 150 285, 180 268, 215 258 C 250 248, 290 240, 340 233 C 400 226, 470 223, 560 221 C 650 219, 740 218, 820 218"
+        fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- gap arrow -->
+  <line x1="770" y1="218" x2="770" y2="140" stroke="#dc2626" stroke-width="1.6"/>
+  <path d="M770 136 l-4 8 l8 0 z" fill="#dc2626"/>
+  <path d="M770 222 l-4 -8 l8 0 z" fill="#dc2626"/>
+  <text x="756" y="176" text-anchor="end" font-size="11.5" fill="#b91c1c" font-weight="600">差距越拉越大</text>
+  <text x="756" y="192" text-anchor="end" font-size="10" fill="#ef4444">钱花了，本事没跟上</text>
+
+  <!-- legend -->
+  <line x1="104" y1="112" x2="140" y2="112" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <text x="150" y="116" font-size="11.5" fill="#1e3a8a">实际：对数曲线，越往后越平</text>
+
+  <line x1="104" y1="138" x2="140" y2="138" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="150" y="142" font-size="11.5" fill="#64748b">以为：算力翻一倍，本事翻一倍</text>
+
+  <!-- end marker -->
+  <circle cx="820" cy="218" r="4.5" fill="#2563eb"/>
+  <text x="812" y="242" text-anchor="end" font-size="10.5" fill="#1e3a8a">再砸，几乎贴着天花板</text>
+
+  <line x1="80" y1="382" x2="852" y2="382" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="460" y="406" text-anchor="middle" font-size="12" fill="#0f172a" font-weight="600">收益是对数的：每一倍算力，换来的进步都比上一倍小</text>
+  <text x="460" y="428" text-anchor="middle" font-size="10.5" fill="#94a3b8">Log returns, everywhere. And every curve eventually turns into an S and flattens out.</text>
+</svg>

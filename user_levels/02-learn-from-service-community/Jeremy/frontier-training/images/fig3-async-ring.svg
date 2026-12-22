@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="PingFang SC,Hiragino Sans GB,system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">异步更新：不在一间机房，也能一起训</text>
+  <text x="480" y="54" text-anchor="middle" font-size="12" fill="#64748b">Asynchronous updates: each machine trains a while, then swaps notes</text>
+
+  <!-- machine boxes -->
+  <rect x="60" y="80" width="200" height="58" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="160" y="106" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">机器 A</text>
+  <text x="160" y="124" text-anchor="middle" font-size="10.5" fill="#64748b">看的是论坛帖子</text>
+
+  <rect x="380" y="80" width="200" height="58" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="480" y="106" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">机器 B</text>
+  <text x="480" y="124" text-anchor="middle" font-size="10.5" fill="#64748b">看的是数学书</text>
+
+  <rect x="700" y="80" width="200" height="58" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="800" y="106" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">机器 C</text>
+  <text x="800" y="124" text-anchor="middle" font-size="10.5" fill="#64748b">看的是代码</text>
+
+  <!-- top arrows -->
+  <line x1="264" y1="109" x2="372" y2="109" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M372 109 l-8 -4 v8 z" fill="#94a3b8"/>
+  <path d="M264 109 l8 -4 v8 z" fill="#94a3b8"/>
+  <text x="318" y="100" text-anchor="middle" font-size="10.5" fill="#475569">每 10 批</text>
+
+  <line x1="584" y1="109" x2="692" y2="109" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M692 109 l-8 -4 v8 z" fill="#94a3b8"/>
+  <path d="M584 109 l8 -4 v8 z" fill="#94a3b8"/>
+  <text x="638" y="100" text-anchor="middle" font-size="10.5" fill="#475569">每 10 批</text>
+
+  <!-- down lines -->
+  <line x1="160" y1="138" x2="160" y2="196" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="480" y1="138" x2="480" y2="196" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="800" y1="138" x2="800" y2="196" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="160" y1="196" x2="800" y2="196" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="330" y="190" text-anchor="middle" font-size="10.5" fill="#64748b">各自先把 100 批的更新加起来</text>
+
+  <!-- aggregation box -->
+  <rect x="250" y="212" width="460" height="72" rx="12" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="480" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532d">交换点：把这一片的更新合并</text>
+  <text x="480" y="262" text-anchor="middle" font-size="11" fill="#166534">同一片网（低延迟）每 10 批换一次；攒到 1000 批，再往上一层走</text>
+
+  <line x1="480" y1="284" x2="480" y2="330" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M480 336 l-5 -9 h10 z" fill="#94a3b8"/>
+  <text x="492" y="314" font-size="10.5" fill="#475569">每 1000 批</text>
+
+  <rect x="330" y="338" width="300" height="52" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="480" y="360" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">其他大洲、其他时区</text>
+  <text x="480" y="378" text-anchor="middle" font-size="10.5" fill="#94a3b8">越往外，换得越稀，但也越省带宽</text>
+
+  <line x1="60" y1="408" x2="900" y2="408" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="480" y="430" text-anchor="middle" font-size="12" fill="#0f172a" font-weight="600">寄到时，这份更新已经“过期 100 批”了——但还是有用</text>
+  <text x="480" y="452" text-anchor="middle" font-size="10.5" fill="#94a3b8">It's stale, but you and I have been reading different documents, so it's still news to me.</text>
+</svg>
